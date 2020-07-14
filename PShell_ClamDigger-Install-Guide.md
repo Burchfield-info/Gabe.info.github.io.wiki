@@ -14,13 +14,13 @@ Furthermore this script will prompt the user for;
 * Directory to store quarantined files
 * Directory to store the log file(automatically appends the log)
 
-Lastly, the script will print out the log and stay alive for 2 minutes, another negligible modification.
+Lastly, the script will print out the log and stay alive for 2 minutes, another negligible modification if needed.
 
 
 
 ***
 
-**In order to run this script you may need to changer the file permissions/unblock the script from PowerShell for the downloaded file.**
+**In order to run this script you may need to changer the file permissions/unblock the script from PowerShell**
 
 As well as Unblock this script via PowerShell which will obviously need to be run as Administrator. I am in now way responsible for the loss of any files, and furthermore you'll likely need to run the command below, note, it assumes you've put the file on your desktop and that your username is username... Be a good sport change the Path to reflect where ever you have downloaded this file to and ensure to include the filename.
 
