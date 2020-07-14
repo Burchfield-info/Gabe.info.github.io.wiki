@@ -1,4 +1,4 @@
-# How to Install / Use ClamAV_DirectoryScan.ps1
+# How to Install / Use PShell_ClamDigger.ps1
 
 ### Download and install [ClamAV for Windows](https://www.clamav.net/downloads#otherversions)
 **Ensure the Install directory is - _C:\Program Files\ClamAV_**
@@ -32,7 +32,7 @@ As well as Unblock this script via PowerShell which will obviously need to be ru
 `Get-ExecutionPolicy -List`
 **Determine the Current Policy**
 
-`Unblock-File -Path C:\Users\Username\Desktop\ClamAV_DirectoryScan.ps1.ps1`
+`Unblock-File -Path C:\Users\Username\Desktop\PShell_ClamDigger.ps1`
 **Create exception for a specific script**
 
 **Then Simply Right Click the Script and Run with PowerShell**
