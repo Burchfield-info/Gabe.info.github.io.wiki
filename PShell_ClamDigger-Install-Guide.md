@@ -1,4 +1,4 @@
-# How to Install / Use PShell_ClamDigger.ps1
+# How to Install / Use PShell_ClamDigger for PowerShell
 
 ### Download and install [ClamAV for Windows](https://www.clamav.net/downloads#otherversions)
 **Ensure the Install directory is - _C:\Program Files\ClamAV_**
