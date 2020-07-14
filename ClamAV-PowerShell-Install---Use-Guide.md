@@ -20,7 +20,6 @@ In order to run this script you may need to changer the file permissions for the
 
 Then Simply Right Click the Script and Run with PowerShell! 
 
-
-### _Did I reinvent the wheel? Maybe, but I needed to learn how to make wheels as well as custom tailor my own scripts to automate these scans. Why do all this, because now more than ever, we surrender our security to exterior agents when simply allowing their software to run unchecked and all the time. ClamAV only scans, what you want, when you want. More iterations of this script will come soon to allow for Windows Task Scheduler to fully automate this process._
+_Did I reinvent the wheel? Maybe, but I needed to learn how to make wheels as well as custom tailor my own scripts to automate these scans. Why do all this, because now more than ever, we surrender our security to exterior agents when simply allowing their software to run unchecked and all the time. ClamAV only scans, what you want, when you want. More iterations of this script will come soon to allow for Windows Task Scheduler to fully automate this process._
 
 
