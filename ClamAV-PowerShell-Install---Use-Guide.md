@@ -1,4 +1,4 @@
-# ClamAV - Install / Use Guide
+# How to Install / Use ClamAV_DirectoryScan.ps1
 
 ### Download and install [ClamAV for Windows](https://www.clamav.net/downloads#otherversions)
 **Ensure the Install directory is - _C:\Program Files\ClamAV_**
