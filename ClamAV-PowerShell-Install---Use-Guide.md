@@ -1,7 +1,7 @@
 # ClamAV - Install / Use Guide
 
 ### Download and install [ClamAV for Windows](https://www.clamav.net/downloads#otherversions)
-**Ensure the Install directory is - _C:Program Files\ClamAV_**
+**Ensure the Install directory is - _C:\Program Files\ClamAV_**
 
 This guide covers the basic installation of this **PowerShell "Scriptlet"** that allows for the quick scan of any given directory with Clam AV. This Script assumes that you have installed ClamAV on your C: Drive in Program Files, otherwise it will need negligible modification. Line six, as of this commit, (cd "C:\Program Files\ClamAV")
 
