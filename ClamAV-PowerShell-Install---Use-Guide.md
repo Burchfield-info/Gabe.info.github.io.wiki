@@ -13,10 +13,15 @@ Furthermore this script will prompt the user for;
 Lastly, the script will print out the log and stay alive for 2 minutes, another negligible modification.
 
 
-### In order to run this script you may need to changer the file permissions for the downloaded file, as well as Unblock this script via PowerShell which will obviously need to be run as Administrator. I am in now way responsible for the loss of any files, and furthermore you'll likely need to run the command below, note, it assumes you've put the file on your desktop and that your username is username... Be a good sport change the Path to reflect where ever you have downloaded this file to and ensure to include the filename.
+### In order to run this script you may need to changer the file permissions/unblock the script from PowerShell for the downloaded file.
 
+As well as Unblock this script via PowerShell which will obviously need to be run as Administrator. I am in now way responsible for the loss of any files, and furthermore you'll likely need to run the command below, note, it assumes you've put the file on your desktop and that your username is username... Be a good sport change the Path to reflect where ever you have downloaded this file to and ensure to include the filename.
+
+`Get-ExecutionPolicy -List`
+**Determine the Current Policy**
 
 `Unblock-File -Path C:\Users\Username\Desktop\ClamAV_DirectoryScan.ps1.ps1`
+**Create exception for a specific script**
 
 ### Then Simply Right Click the Script and Run with PowerShell! 
 
