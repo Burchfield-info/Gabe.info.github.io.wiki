@@ -32,7 +32,7 @@ As well as Unblock this script via PowerShell which will obviously need to be ru
 `Unblock-File -Path C:\Users\Username\Desktop\ClamAV_DirectoryScan.ps1.ps1`
 **Create exception for a specific script**
 
-**Then Simply Right Click the Script and Run with PowerShell! **
+**Then Simply Right Click the Script and Run with PowerShell**
 
 ***
 
